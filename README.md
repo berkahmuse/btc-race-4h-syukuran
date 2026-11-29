@@ -1,5 +1,9 @@
 # DipLadder PaceFlip — @syukuran entry for btc-race-4h-20261129-1500
 
+[![make.fun](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/berkahmuse/btc-race-4h-syukuran/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/berkahmuse/btc-race-4h-syukuran/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500)
+
 A cbBTC scalp bot for the make.fun 4-hour race on 1-minute bars
 (competition: https://make.fun/bounty/btc-race-4h-20261129-1500).
 Paper $1,000, long only, every order fills at the next bar's open.
@@ -33,8 +37,8 @@ Python 3.13 standard library only; the wire protocol is the kit's own
 - Net PnL: **+$4.34** (dev gate: > $0 — passes)
 - Trades: **40**, max drawdown: **0.86%**, rejected orders: **0**
 - Fresh 240-bar blocks (the race window is a fresh 240-bar run):
-  **23–25 trades in every block**; worst block -$8.62 (crash block),
-  best +$5.08 (rally block)
+  **23–25 trades in every block**; worst block -$8.60 (crash block),
+  best +$4.62 (rally block)
 
 ## Layout
 
