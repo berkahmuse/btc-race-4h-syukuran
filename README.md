@@ -32,13 +32,13 @@ decisions come from the bars the harness sends and the fills it reports.
 Python 3.13 standard library only; the wire protocol is the kit's own
 `makefun_bars` shim, vendored byte-identical under `vendor/`.
 
-## Results (dev window, official kit grade-local, 3 identical runs)
+## Results (dev window, official kit grade-local, 2 identical runs)
 
-- Net PnL: **+$4.34** (dev gate: > $0 — passes)
-- Trades: **40**, max drawdown: **0.86%**, rejected orders: **0**
+- Net PnL: **+$4.42** (dev gate: > $0 — passes)
+- Trades: **40**, max drawdown: **0.79%**, rejected orders: **0**
 - Fresh 240-bar blocks (the race window is a fresh 240-bar run):
-  **23–25 trades in every block**; worst block -$8.60 (crash block),
-  best +$4.62 (rally block)
+  **24–28 trades in every block**; worst block -$7.87 (crash block),
+  best +$4.42 (rally block)
 
 ## Layout
 
