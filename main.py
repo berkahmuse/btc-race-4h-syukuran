@@ -12,7 +12,7 @@ Strategy (built from the dev window in the kit, 1440 one-minute cbBTC bars):
   cooldown between rung buys.
   Engine B — pace flip (the guardrail engine): the race window needs at
   least 20 trades, and the ladder alone makes far fewer in quiet 4h blocks.
-  While the bot is behind a pace of one trade per 11 bars (and only during
+  While the bot is behind a pace of one trade per 10 bars (and only during
   the first 260 bars, i.e. the 240-bar race window), it holds a $110 unit
   long when the close is above its EMA(3) and flat when below. The flip is
   deliberately small and pace-gated: it exists to clear the trade-count bar,
@@ -49,7 +49,7 @@ LADDER_START_BAR = 40  # bars of history before the first rung
 
 # --- Engine B: pace flip ---
 FLIP_USDC = 110.0     # $110 unit: stays above the $100 min notional on a sell
-PACE_DEN = 11.0       # one trade per 11 bars of pace
+PACE_DEN = 10.0       # one trade per 10 bars of pace
 FLIP_SLACK = 0.0
 FLIP_START_BAR = 5    # EMA(3) needs a few bars before it means anything
 FLIP_UNTIL_BAR = 260  # the flip only guards the 240-bar race window
