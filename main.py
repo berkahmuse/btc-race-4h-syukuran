@@ -17,7 +17,7 @@ rung buys.
 
 Engine B -- pace flip (the guardrail engine). The race window needs at
 least 20 trades and the ladder alone makes too few in quiet blocks. While
-behind a pace of 1 trade per 10 bars -- and only during the first 260 bars
+behind a pace of 1 trade per 9 bars -- and only during the first 240 bars
 (the 240-bar race window) -- hold a $110 unit long when the close is above
 its EMA(3) and flat when below. Small and pace-gated: it exists to clear
 the trade-count bar, not to chase PnL.
@@ -49,8 +49,8 @@ ENTRY_BAND_BPS = 20                  # buy only within 20 bps past the crossed l
 CRASH_BRAKE_BPS = -40                # no ladder buy while 10-bar return < -40 bps
 COOLDOWN_BARS = 3                    # bars between ladder rung buys
 SMA_LEN = 30
-PACE_BARS_PER_TRADE = 10             # flip active while behind 1 trade / 10 bars
-PACE_WINDOW_BARS = 260               # flip buys only during the first 260 bars
+PACE_BARS_PER_TRADE = 9              # flip active while behind 1 trade / 9 bars
+PACE_WINDOW_BARS = 240               # flip buys only during the first 240 bars
 MAX_SLIPPAGE_BPS = 500               # generous: a 1-minute BTC move rarely tops 5%
 
 
