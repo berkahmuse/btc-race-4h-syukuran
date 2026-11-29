@@ -23,9 +23,10 @@ decisions come from the bars the harness sends and the fills it reports.
 Standard library only; the wire protocol is the kit's own shim, vendored
 byte-identical under vendor/.
 
-Dev window (local grade, kit data): net PnL +$4.51, 38 trades, max
-drawdown 0.9%. Per 240-bar block (fresh $1000 each): 21-23 trades in every
-block, worst-block PnL -$8.57 (crash block), best +$5.41 (rally block).
+Dev window (official kit grade-local, 3 identical runs): net PnL +$4.34,
+40 trades, max drawdown 0.86%, 0 rejected orders. Fresh 240-bar blocks
+(the race window is a fresh 240-bar run): 23-25 trades in every block,
+worst-block PnL -$8.62 (crash block), best +$5.08 (rally block).
 """
 
 import os
